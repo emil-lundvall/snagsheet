@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://emil-lundvall.github.io/snagsheet/sitemap.xml
+Sitemap: https://snagsheet.github.io/sitemap.xml
